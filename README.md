@@ -2,4 +2,9 @@
 
 # untenschiedener_name
 
-Created in [T3 Code](https://t3.codes).
+Release Plan für eine Code-First Video-Pipeline: Shorts komplett aus Code bauen, auf Linux, 100 % FOSS.
+
+- 🌐 Website: <https://vaspyyy.github.io/untenschiedener-name/>
+- 📄 Plan als Text: [RELEASE_PLAN.md](RELEASE_PLAN.md)
+
+Die Website liegt in [`docs/`](docs/) und wird über GitHub Pages ausgeliefert.
