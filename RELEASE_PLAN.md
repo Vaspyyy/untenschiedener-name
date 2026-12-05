@@ -1,7 +1,7 @@
 # Release Plan: Code-First Video-Pipeline
 
 > Shorts komplett aus Code bauen. Die KI schneidet nicht, sie füllt nur ein Datenmodell aus.
-> Hübsche Version zum Durchscrollen: <https://vaspyyy.github.io/untenschiedener-name/>
+> Interaktive Version als Level-Karte mit Minispielen: <https://vaspyyy.github.io/untenschiedener-name/>
 
 Wenn du das direkt als pure Linux/KDE-Wayland-FOSS-Kiste aufziehst, fällt der ganze Cross-Platform-Ballast komplett weg: kein PowerShell-Gefrickel, kein komischer Mac-Workaround, einfach nativer PTY, PipeWire und Hardware-ffmpeg.
 
